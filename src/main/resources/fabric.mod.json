@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "texturepalette",
+  "version": "1.0.0",
+  "name": "Texture Palette",
+  "description": "Pick how many blocks are in your palette and bind a key to each one for fast hand-texturing.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.texturepalette.TexturePaletteClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "fabric-api": "*"
+  }
+}

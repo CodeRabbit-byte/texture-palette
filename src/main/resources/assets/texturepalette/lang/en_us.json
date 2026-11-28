@@ -1,0 +1,19 @@
+{
+  "key.category.texturepalette.main": "Texture Palette",
+  "key.texturepalette.slot1": "Palette Slot 1",
+  "key.texturepalette.slot2": "Palette Slot 2",
+  "key.texturepalette.slot3": "Palette Slot 3",
+  "key.texturepalette.slot4": "Palette Slot 4",
+  "key.texturepalette.slot5": "Palette Slot 5",
+  "key.texturepalette.slot6": "Palette Slot 6",
+  "key.texturepalette.slot7": "Palette Slot 7",
+  "key.texturepalette.slot8": "Palette Slot 8",
+  "key.texturepalette.slot9": "Palette Slot 9",
+  "key.texturepalette.slot10": "Palette Slot 10",
+  "key.texturepalette.slot11": "Palette Slot 11",
+  "key.texturepalette.slot12": "Palette Slot 12",
+  "key.texturepalette.menu": "Open Palette Menu",
+  "key.texturepalette.brush": "Toggle Cluster Brush",
+  "key.texturepalette.next": "Next Palette Block",
+  "key.texturepalette.prev": "Previous Palette Block"
+}
